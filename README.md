@@ -47,8 +47,7 @@ I approach security through hands-on experimentation: assume nothing, verify eve
 ## Recent Activity
 
 <!-- AUTO:ACTIVITY:START -->
-- Oct 7, 2026: pushed 1 commit to [BULLSH4RK/sismul](https://github.com/BULLSH4RK/sismul).
-- Oct 7, 2026: created a branch in [BULLSH4RK/sismul](https://github.com/BULLSH4RK/sismul).
+_No recent public activity was found._
 <!-- AUTO:ACTIVITY:END -->
 
 ---
