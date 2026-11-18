@@ -47,7 +47,7 @@ I approach security through hands-on experimentation: assume nothing, verify eve
 ## Recent Activity
 
 <!-- AUTO:ACTIVITY:START -->
-_No recent public activity was found._
+- Nov 17, 2026: created a branch in [BULLSH4RK/sismul-tugas](https://github.com/BULLSH4RK/sismul-tugas).
 <!-- AUTO:ACTIVITY:END -->
 
 ---
