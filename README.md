@@ -49,7 +49,6 @@ I approach security through hands-on experimentation: assume nothing, verify eve
 <!-- AUTO:ACTIVITY:START -->
 - Dec 10, 2026: pushed 1 commit to [BULLSH4RK/ROYDITORIA](https://github.com/BULLSH4RK/ROYDITORIA).
 - Nov 29, 2026: created a branch in [BULLSH4RK/ROYDITORIA](https://github.com/BULLSH4RK/ROYDITORIA).
-- Nov 25, 2026: created a branch in [BULLSH4RK/marginku](https://github.com/BULLSH4RK/marginku).
 <!-- AUTO:ACTIVITY:END -->
 
 ---
